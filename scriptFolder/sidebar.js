@@ -34,7 +34,7 @@ class SpecialSidebar extends HTMLElement {
         <aside class="sidebar" id="tef-sidebar-aside">
 
         <div class="sidebar-logo" onclick="window.location.href='index.html'" style="cursor:pointer">
-                <img class="logo-icon" src="images/TEF-image-200.jpeg" width="100" height="100" alt="Logo" decoding="async">
+                <img class="logo-icon" src="images/TEF-favicon.png" width="100" height="100" alt="Logo" decoding="async">
                 <div class="logo-text">
                     <span class="top">THE ECONOMIC</span>
                     <span class="bot">FORUM</span>
